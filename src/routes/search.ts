@@ -1,7 +1,7 @@
 import { Router } from 'express';
-import { db } from '../db';
-import { embed } from '../embed';
-import { migratePosts, filteredSearch } from '../qdrant';
+import { db } from '../db.js';
+import { embed } from '../embed.js';
+import { migratePosts, filteredSearch } from '../qdrant.js';
 
 export const searchRouter = Router();
 

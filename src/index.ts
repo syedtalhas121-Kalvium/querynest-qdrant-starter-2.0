@@ -1,6 +1,6 @@
 import 'dotenv/config';
 import express from 'express';
-import { searchRouter } from './routes/search';
+import { searchRouter } from './routes/search.js';
 
 const app = express();
 app.use(express.json());

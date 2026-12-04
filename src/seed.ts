@@ -1,5 +1,5 @@
-import { db } from './db';
-import { embed } from './embed';
+import { db } from './db.js';
+import { embed } from './embed.js';
 
 const TOPICS = [
   'how to fix N+1 queries in Prisma',
